@@ -5,6 +5,7 @@
 [![Coverage Status](https://coveralls.io/repos/github/opendatacube/datacube-core/badge.svg?branch=develop)](https://coveralls.io/github/opendatacube/datacube-core?branch=develop)
 [![Documentation Status](https://readthedocs.org/projects/datacube-core/badge/?version=stable)](http://datacube-core.readthedocs.io/en/stable/?badge=stable)
 
+
 ### Conda
 
 Linux: [![Circle CI](https://circleci.com/gh/conda-forge/datacube-feedstock.svg?style=shield)](https://circleci.com/gh/conda-forge/datacube-feedstock)
@@ -14,9 +15,11 @@ Windows: [![AppVeyor](https://ci.appveyor.com/api/projects/status/github/conda-f
 Version: [![Anaconda-Server Badge](https://anaconda.org/conda-forge/datacube/badges/version.svg)](https://anaconda.org/conda-forge/datacube)
 Downloads: [![Anaconda-Server Badge](https://anaconda.org/conda-forge/datacube/badges/downloads.svg)](https://anaconda.org/conda-forge/datacube)
 
+
 ## Digital Earth Australia
 
-[![Build Status](https://travis-ci.org/GeoscienceAustralia/digitalearthau.svg?branch=master)](https://travis-ci.org/GeoscienceAustralia/digitalearthau)
+[![Build Status](https://travis-ci.org/GeoscienceAustralia/digitalearthau.svg?branch=develop)](https://travis-ci.org/GeoscienceAustralia/digitalearthau)
+
 
 ## Statistics
 
